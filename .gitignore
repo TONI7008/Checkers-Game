@@ -1,0 +1,16 @@
+# Build directories
+build/
+build-*/
+
+# Qt / IDE
+.qtcreator/
+CMakeLists.txt.user*
+.cache/
+compile_commands.json
+
+# Claude Code
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
